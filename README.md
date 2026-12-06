@@ -62,6 +62,7 @@
 - `docs/12v-3000w-build-checklist-bangla.md` — **১২V 3000W বিল্ড/জোড়া চেকলিস্ট (স্কেল 2kW–5kW)**
 - `docs/12v-5000w-busbar-cable-fuse-guide-bangla.md` — **১২V 5000W স্পেশাল নোট (বাসবার/কেবল/ফিউজ/ব্যাটারি/সার্জ)**
 - `docs/transformer-copper-sizing-12v-2kw-5kw-bangla.md` — **১২V 2kW–5kW ট্রান্সফরমার/কপার সাইজিং গাইড**
+- `docs/repair-case-study-template-bangla.md` — **রিপেয়ার কেস-স্টাডি টেমপ্লেট**
 
 ## ৬) পরবর্তী সংগ্রহ (ধাপে ধাপে বাড়ানো যাবে)
 - EGS002/EG8010 ডেটাশিট/অ্যাপ নোট, SG3525/IR2110/TL494 datasheet
