@@ -56,7 +56,11 @@
 - আমি রেফারেন্স রিপো থেকে প্রাসঙ্গিক স্কিম্যাটিক/কোড অংশ বের করে ব্যাখ্যা করব, হিসাব দেব, আর চেকলিস্ট/পরিকল্পনা বানাব।
 - প্রয়োজন হলে আরও GitHub রিপো/ডক খুঁজে এই `repos/`-এ যোগ করব।
 
-## ৫) পরবর্তী সংগ্রহ (ধাপে ধাপে বাড়ানো যাবে)
+## ৫) নতুন যোগ করা নোট
+- `docs/big-inverter-reference-notes.md` — 4kW/5kW রেফারেন্স (EGS002/EG8010/SG3525) থেকে সারাংশ
+- `docs/12v-high-power-parallel-inverter-bangla.md` — **১২V থেকে 2kW-5kW: ছোট চাইনিজ ইনভার্টার/বোর্ড প্যারালেল করে শক্তি বাড়ানো (গবেষণা/নির্দেশনা)**
+
+## ৬) পরবর্তী সংগ্রহ (ধাপে ধাপে বাড়ানো যাবে)
 - EGS002/EG8010 ডেটাশিট/অ্যাপ নোট, SG3525/IR2110/TL494 datasheet
 - हाई-পাওয়ার H-bridge/low-frequency inverter reference designs
 - Battery charging profiles (LiFePO4/Lead-acid) ও BMS বেসিক
