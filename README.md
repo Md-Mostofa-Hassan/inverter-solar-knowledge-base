@@ -60,6 +60,7 @@
 - `docs/big-inverter-reference-notes.md` — 4kW/5kW রেফারেন্স (EGS002/EG8010/SG3525) থেকে সারাংশ
 - `docs/12v-high-power-parallel-inverter-bangla.md` — **১২V থেকে 2kW-5kW: ছোট চাইনিজ ইনভার্টার/বোর্ড প্যারালেল করে শক্তি বাড়ানো (গবেষণা/নির্দেশনা)**
 - `docs/12v-3000w-build-checklist-bangla.md` — **১২V 3000W বিল্ড/জোড়া চেকলিস্ট (স্কেল 2kW–5kW)**
+- `docs/12v-5000w-busbar-cable-fuse-guide-bangla.md` — **১২V 5000W স্পেশাল নোট (বাসবার/কেবল/ফিউজ/ব্যাটারি/সার্জ)**
 
 ## ৬) পরবর্তী সংগ্রহ (ধাপে ধাপে বাড়ানো যাবে)
 - EGS002/EG8010 ডেটাশিট/অ্যাপ নোট, SG3525/IR2110/TL494 datasheet
